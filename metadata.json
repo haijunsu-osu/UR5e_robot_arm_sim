@@ -1,0 +1,5 @@
+{
+  "name": "UR5e Kinematics Simulator",
+  "description": "A 3D interactive simulation of the UR5e robot arm demonstrating Forward (FK) and Inverse Kinematics (IK) with real-time math visualization.",
+  "requestFramePermissions": []
+}
